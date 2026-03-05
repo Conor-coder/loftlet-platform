@@ -5,7 +5,9 @@
   "scripts": {
     "start": "bunx rork start -p b47qi48kgqlfh1aw6i8fy --tunnel",
     "start-web": "bunx rork start -p b47qi48kgqlfh1aw6i8fy --web --tunnel",
-    "start-web-dev": "DEBUG=expo* bunx rork start -p b47qi48kgqlfh1aw6i8fy --web --tunnel"
+    "start-web-dev": "DEBUG=expo* bunx rork start -p b47qi48kgqlfh1aw6i8fy --web --tunnel",
+    "android": "expo run:android",
+    "ios": "expo run:ios"
   },
   "dependencies": {
     "@expo/vector-icons": "^14.1.0",

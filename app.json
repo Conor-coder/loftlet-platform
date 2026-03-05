@@ -22,7 +22,7 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "app.rork.loftlet-peer-to-peer-storage"
+      "package": "com.rork.loftlet"
     },
     "web": {
       "favicon": "./assets/images/favicon.png"
